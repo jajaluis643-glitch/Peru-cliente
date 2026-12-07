@@ -1,0 +1,12 @@
+{
+  "type": "preload-native",
+  "name": "PERÚ CLIENT",
+  "author": "PERU CLIENT",
+  "version": "0.1.0-scaffold",
+  "entry": "libperu_client.so",
+  "minecraft_versions": [
+    "1.26.60"
+  ],
+  "overwrite_files": [],
+  "overwrite_folders": []
+}
